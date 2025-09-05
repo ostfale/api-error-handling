@@ -1,0 +1,7 @@
+### GET request to example server
+# curl -i http://localhost:8080/hello
+GET http://localhost:8080/hello
+
+###
+
+
